@@ -32,6 +32,7 @@ The system also incorporates AI-powered features to support question generation 
 - **AI APIs** – Intelligent question generation and answer processing
 - **AI-Assisted Development Tools** – Supporting the development process
 
-## Project Documentation
+## Project Documentation & Source Code
 
-For more information about the project, its features, and system architecture, please refer to the **[SmartClass.pdf](SmartClass.pdf)** file included in this repository.
+- For more information about the project, its features, and system architecture, please refer to the **[SmartClass.pdf](SmartClass.pdf)** file.
+- To explore selected parts of the source code, download and extract the **[smartclass.rar](smartclass.rar)** archive.
